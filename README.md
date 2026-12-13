@@ -1,58 +1,34 @@
-# Hi there, I'm Priyen Parekh 👋
+[![Priyen Parekh — AI & Machine Learning Engineer. Research. Engineer. Deploy.](https://raw.githubusercontent.com/Priyen-Parekh/Priyen-portfolio/main/public/social.jpg)](https://www.priyen.xyz/)
 
-## 🎓 About Me
-Graduate Computer Science student at **Southern Methodist University** specializing in **Machine Learning**, **NLP**, and **Large Language Models**. I'm passionate about building scalable, trustworthy AI systems that solve real-world problems.
+<p align="center">
+  <strong><a href="https://www.priyen.xyz/">www.priyen.xyz</a></strong> &nbsp;·&nbsp;
+  <a href="https://www.priyen.xyz/resume/">Résumé</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/priyen-parekh-smu">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:thepriyen@outlook.com">Email</a>
+</p>
 
-🔬 Currently researching LLM-based systems for citation verification and psychology trait prediction  
-📍 Based in Dallas, TX  
-🎯 Seeking Machine Learning / Research Internship opportunities  
+I’m Priyen, an AI and machine learning engineer in **Dallas, Texas**. I build agents that analyze data with Python. My graduate research at **Southern Methodist University** explores how language models interpret legal arguments and life stories.
 
-## 🔬 Research Interests
-- Large Language Models (LLMs) & Agentic AI
-- Natural Language Processing & Retrieval-Augmented Generation (RAG)
-- Model Evaluation & Trustworthy AI Systems
-- Computer Vision & Multimodal Learning
+I’m open to AI engineering roles and research collaborations.
 
-## 🛠️ Tech Stack
+## Selected research
 
-**Languages & Frameworks:**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+**[L3CV · Legal citation verification](https://www.priyen.xyz/research/l3cv/)** · [Source code](https://github.com/Priyen-Parekh/L3CV)
 
-**ML/AI Technologies:**  
-- 🤖 Transformers, LLMs, RAG Systems
-- 📊 Scikit-learn, Pandas, NumPy
-- 📈 Model Evaluation & A/B Testing
-- 🎨 Matplotlib, Seaborn, Tableau, Power BI
+Does the cited case exist, and does it support the argument? I built the Flask workflow that retrieves and ranks CourtListener matches for our models to review. I presented our IEEE paper at ICECET 2026 in Rome.
 
-**Databases:**  
-- MySQL, PostgreSQL
+**[FACET · Personality estimation from life stories](https://www.priyen.xyz/research/facet/)** · arXiv preprint
 
-## 🔥 Featured Projects
+I combined Mistral embeddings with 75 psycholinguistic features to model 30 facets of personality. We tested how well those facets predicted self-reported Big Five scores in a study of 1,332 people.
 
-### 🤖 LLM-Based Citation Verification System
-Advanced citation checking pipeline using RAG to verify factual consistency between generated claims and source documents. Includes Bluebook validation and ensemble-based reasoning to reduce hallucinations.
+## Engineering projects
 
-### 📄 dAilygrInd - Intelligent Resume Matching Platform
-NLP-powered platform that ranks resumes against job descriptions using semantic similarity and feature extraction. Includes AI interview assistant for soft skills assessment.
+- **[Reno](https://www.priyen.xyz/projects/reno/)** pairs a language model that plans each analysis step with Python tools that clean and summarize tables in pandas. [Step through an example](https://www.priyen.xyz/playground/#agent).
+- **[Brain tumor MRI classification](https://www.priyen.xyz/projects/brain-tumor-classification/)** compares a CNN with two ways of adapting Swin-Tiny. We tracked recall for each class to see which tumors the models missed.
+- **[Mars terrain segmentation](https://www.priyen.xyz/projects/mars-terrain-segmentation/)** uses a transformer to label each pixel in Curiosity rover images. We added a second output to trace the boundaries between sand, soil and bedrock.
 
-### 🖼️ Deep Learning for Image Recognition
-CNN architectures built with PyTorch/TensorFlow for plant disease detection and facial emotion recognition on CIFAR-10 and custom datasets.
+[Explore the PyTorch notebooks](https://github.com/Priyen-Parekh/MLNN) · [Browse all projects](https://www.priyen.xyz/projects/)
 
-### 💳 Machine Learning Fraud Detection System
-Supervised ML pipeline using ensemble methods to detect fraudulent transactions under real-world class imbalance constraints.
+## The Intelligence Lab
 
-## 📊 GitHub Stats
-
-![Priyen's GitHub stats](https://github-readme-stats.vercel.app/api?username=Priyen-Parekh&show_icons=true&theme=tokyonight)
-
-## 📫 Let's Connect!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyen-parekh-smu)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:thepriyen@outlook.com)
-
----
-💡 *"Building intelligent systems that bridge research and real-world impact"*
+Try the [model evaluation demo](https://www.priyen.xyz/playground/#evaluation). Raise the decision threshold from **0.50** to **0.80**. How many false alarms disappear, and how many true positives do you lose?
